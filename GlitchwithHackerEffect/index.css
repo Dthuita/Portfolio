@@ -1,0 +1,6 @@
+#myCanvas:hover{
+    transform: scale(1.5);
+}   
+#myCanvas{
+    transition: transform 0.5s ease-in-out;
+}
